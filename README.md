@@ -19,6 +19,7 @@ Visit our [CTFtime](https://ctftime.org/team/409827) team profile to follow our 
 A selection of competitions we have participated in:
 
 **Local Competitions**
+- **Gryphons CTF 2026 - Qualifiers**
 - **Hack N' Flag 2026 - Finals**
 - **Hack N' Flag 2026 - Qualifiers**
 - **Cyber League 2026 - Playoffs**
